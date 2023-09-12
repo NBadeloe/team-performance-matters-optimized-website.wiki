@@ -1,1 +1,1 @@
-Welcome to the team-performance-matters-optimized-website wiki!
+Welkom bij de persoonlijke [deze wiki](https://github.com/mcphendriks/team-performance-matters-optimized-website/wiki)team-performance-matters-optimized-website wiki! Om het process in teamverband te zien check [deze wiki](https://github.com/mcphendriks/team-performance-matters-optimized-website/wiki).
