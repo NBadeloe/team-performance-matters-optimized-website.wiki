@@ -4,15 +4,6 @@ In de integratiefase voeren wij de aanpassingen door zodat iedereen ze kan zien 
 ## Pull-request
 Wij hebben er voor gekozen om te werken in branches en om te werken met pull requests. wij hebben er ook voor gekozen om de merge alleen te doen als iedereen de code heeft gecheckt en appoved heeft.
 
-@Stashed changes
-Michelle: Omdat Nandita bezig was om "plantnew" samen te voegen met de main branch terwijl ik op dat moment wijzigingen aan het doorvoeren was in de main branch, kon ik de "fetch origin" niet uitvoeren. Daarom heb ik de wijzigingen in een stash opgeslagen voor later gebruik. Later kwamen we erachter dat je in GitHub Desktop slechts één stash tegelijkertijd kunt gebruiken.
-
-
-
-<img width="500" alt="Screenshot 2023-05-10 at 12 55 11" src="https://github.com/mcphendriks/team-performance-matters-optimized-website/assets/106346778/9e2964d7-3ef6-4070-b88f-83b14d6637c1">
-
-
-
 
 ## Handel het *pull-request* af.
 1. push jouw code naar je eigen branch.
@@ -30,7 +21,18 @@ Michelle: Omdat Nandita bezig was om "plantnew" samen te voegen met de main bran
 
 8. Om zeker te zijn check de code na en approve de current of incoming change
 <img width="758" alt="s7oJZ" src="https://github.com/mcphendriks/team-performance-matters-optimized-website/assets/48018083/089f806b-4385-489d-8ce9-31a598a5cdcc">
+
 8. Je code zou nu goed gemerged moeten zijn:)
+
+@Stashed changes
+Michelle: Omdat Nandita bezig was om "plantnew" samen te voegen met de main branch terwijl ik op dat moment wijzigingen aan het doorvoeren was in de main branch, kon ik de "fetch origin" niet uitvoeren. Daarom heb ik de wijzigingen in een stash opgeslagen voor later gebruik. Later kwamen we erachter dat je in GitHub Desktop slechts één stash tegelijkertijd kunt gebruiken.
+
+
+
+<img width="500" alt="Screenshot 2023-05-10 at 12 55 11" src="https://github.com/mcphendriks/team-performance-matters-optimized-website/assets/106346778/9e2964d7-3ef6-4070-b88f-83b14d6637c1">
+
+
+
 
 
 #### Materiaal integratiefase
