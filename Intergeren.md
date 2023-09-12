@@ -38,5 +38,7 @@ Michelle: Omdat Nandita bezig was om "plantnew" samen te voegen met de main bran
 #### Materiaal integratiefase
 
 - [Creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+
 - [GitHub, Aan een project bijdragen](https://git-scm.com/book/nl/v2/GitHub-Aan-een-project-bijdragen) (laat je niet afschrikken door de command line code, jij kunt daar prima GitHub Desktop voor gebruiken!)
--[uitleg video branch protection](https://www.youtube.com/watch?v=CNCE1gts2Yw)
+
+- [uitleg video branch protection](https://www.youtube.com/watch?v=CNCE1gts2Yw)
