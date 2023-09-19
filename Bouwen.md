@@ -132,6 +132,8 @@ function fixStepIndicator(n) {
 
 #### Materiaal bouwfase
 
-- [Frontend Performance Checklist van Smashing Magazine](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/).
+- [Frontend Performance Checklist van Smashing Magazine](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)
+
 - [How to Improve your Form Conversion Rates van Zuko blog](https://www.zuko.io/blog/the-12-most-effective-ways-to-increase-your-form-and-checkout-conversion-rate)
+
 - [Is a Single Page Form or Multi Step Form Better for Conversion? van zuko blog](https://www.zuko.io/blog/single-page-or-multi-step-form#:~:text=Multi-step%20forms%20work%20best,you%20keep%%20for%20more.)
